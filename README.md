@@ -64,53 +64,152 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fine-grained, cloud-native authorization platform providing policy-based access
-control for applications and APIs.
+> **No longer operating.** This company or product has shut down, been discontinued, or been deprecated. This profile is kept as a historical record and is not maintained or rated.
 
-## Overview
+Aserto is a cloud-native authorization platform providing fine-grained, policy-based access control for applications and APIs. Built on Open Policy Agent (OPA) and a Google Zanzibar-inspired directory, Aserto exposes REST and gRPC APIs for the Authorizer (real-time authorization decisions), Directory (managing users, groups, objects, and relations), and Decision Logs (audit trails of authorization events). The open-source Topaz engine carries the technology forward after the commercial SaaS control plane was wound down in May 2025.
 
-Aserto was a cloud-native authorization service built on Open Policy Agent (OPA)
-and a Google Zanzibar-inspired relationship directory. The platform provided
-sub-millisecond authorization decisions through a hybrid architecture — a hosted
-control plane managing policies and a local or edge Authorizer evaluating
-decisions in-process. The commercial SaaS control plane was wound down in May
-2025; the open-source Topaz project continues as the community successor.
+**Areas:** Authorization · Fine-Grained Access Control · RBAC · ABAC · ReBAC · Policy · Open Policy Agent · OPA · Cloud-Native · Security · Defunct
 
-## APIs
+## Aserto on APIs.io (historical record)
 
-| API | Description | Docs |
-|-----|-------------|------|
-| Authorizer API | Real-time /is, /query, /decisiontree policy evaluation | [Docs](https://docs.aserto.com/docs/authorizer-guide/overview) |
-| Directory API | CRUD for users, groups, objects, and relations | [Docs](https://docs.aserto.com/docs/api-reference) |
-| Decision Logs API | Audit trail of authorization decisions | [Docs](https://docs.aserto.com/docs/api-reference) |
-| Control Plane API | Policy and Edge Authorizer lifecycle management (historical) | [Docs](https://docs.aserto.com/docs/api-reference) |
+Everything profiled for Aserto is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aserto/](https://apis.io/providers/aserto/)** — or go straight to one of the APIs or properties below.
 
-## SDKs
+### APIs (8)
 
-- Go: [aserto-dev/go-aserto](https://github.com/aserto-dev/go-aserto)
-- Node.js: [aserto-dev/aserto-node](https://github.com/aserto-dev/aserto-node)
-- Python: [aserto-dev/aserto-python](https://github.com/aserto-dev/aserto-python)
-- .NET: [aserto-dev/aserto-dotnet](https://github.com/aserto-dev/aserto-dotnet)
-- JavaScript (SPA): [aserto-dev/aserto-spa-js](https://github.com/aserto-dev/aserto-spa-js)
+- [Aserto Decision Logs API](https://apis.io/apis/aserto/aserto-decision-logs-api/) — Collects and surfaces a complete audit trail of authorization decisions made by connected Authorizer instances. Supports compliance, debugging, and…
+- [Aserto Control Plane API](https://apis.io/apis/aserto/aserto-control-plane-api/) — Management API for the Aserto SaaS control plane (wound down May 2025, succeeded by the open-source Topaz project). Provided lifecycle management of…
+- [Aserto Authorizer API](https://apis.io/apis/aserto/aserto-authorizer-api/) — The Authorizer API from Aserto — 4 operation(s) for authorizer.
+- [Aserto Decision Logs API](https://apis.io/apis/aserto/aserto-decision-logs-api/) — The decision_logs API from Aserto — 6 operation(s) for decision_logs.
+- [Aserto Directory API](https://apis.io/apis/aserto/aserto-directory-api/) — The directory API from Aserto — 14 operation(s) for directory.
+- [Aserto Info API](https://apis.io/apis/aserto/aserto-info-api/) — The Info API from Aserto — 1 operation(s) for info.
+- [Aserto Policy API](https://apis.io/apis/aserto/aserto-policy-api/) — The Policy API from Aserto — 2 operation(s) for policy.
+- [Aserto Auth ZEN API](https://apis.io/apis/aserto/aserto-auth-zen-api/) — The Auth ZEN API from Aserto — 5 operation(s) for auth zen.
 
-## Links
+### Published properties
 
-- Website: https://www.aserto.com/
-- Documentation: https://docs.aserto.com/docs
-- GitHub: https://github.com/aserto-dev
-- Blog: https://www.aserto.com/blog
-- LinkedIn: https://www.linkedin.com/company/aserto-com
-- X: https://x.com/aserto_com
-- OpenAPI Specs: https://github.com/aserto-dev/openapi-directory
-- Topaz (successor): https://www.topaz.sh/
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## Files
+#### Agentic access (1)
 
-- `apis.yml` — APIs.json 0.19 provider index
-- `plans/aserto-plans-pricing.yml` — API Commons Plans 0.1
-- `rate-limits/aserto-rate-limits.yml` — API Commons Rate Limits 0.1
-- `finops/aserto-finops.yml` — FinOps Framework 1.0 FOCUS-aligned profile
+Which operations an agent can call, which act, and which need a human in the loop.
 
-## Maintainer
+- [Aserto Agentic Access](https://apis.io/agentic-access/aserto/aserto-agentic-access/)
 
-Kin Lane — kin@apievangelist.com
+#### JSON Schema (107)
+
+The data models the API reads and writes.
+
+- [apiIdentityContext](https://apis.io/schemas/aserto/aserto-authorizer-apiidentitycontext/)
+- [apiIdentityType](https://apis.io/schemas/aserto/aserto-authorizer-apiidentitytype/)
+- [apiModule](https://apis.io/schemas/aserto/aserto-authorizer-apimodule/)
+- [apiPolicyContext](https://apis.io/schemas/aserto/aserto-authorizer-apipolicycontext/)
+- [apiPolicyInstance](https://apis.io/schemas/aserto/aserto-authorizer-apipolicyinstance/)
+- [authorizerv2Decision](https://apis.io/schemas/aserto/aserto-authorizer-authorizerv2decision/)
+- [protobufAny](https://apis.io/schemas/aserto/aserto-authorizer-protobufany/)
+- [protobufNullValue](https://apis.io/schemas/aserto/aserto-authorizer-protobufnullvalue/)
+- [rpcStatus](https://apis.io/schemas/aserto/aserto-authorizer-rpcstatus/)
+- [v2CompileRequest](https://apis.io/schemas/aserto/aserto-authorizer-v2compilerequest/)
+- [v2CompileResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2compileresponse/)
+- [v2DecisionTreeOptions](https://apis.io/schemas/aserto/aserto-authorizer-v2decisiontreeoptions/)
+- [v2DecisionTreeRequest](https://apis.io/schemas/aserto/aserto-authorizer-v2decisiontreerequest/)
+- [v2DecisionTreeResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2decisiontreeresponse/)
+- [v2GetPolicyResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2getpolicyresponse/)
+- [v2InfoResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2inforesponse/)
+- [v2IsRequest](https://apis.io/schemas/aserto/aserto-authorizer-v2isrequest/)
+- [v2IsResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2isresponse/)
+- [v2ListPoliciesResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2listpoliciesresponse/)
+- [- PATH_SEPARATOR_UNKNOWN: Value not set.\n - PATH_SEPARATOR_DOT: Dot \".\" path separator\n - PATH_SEPARATOR_SLASH: Slash \"/\" path separtor](https://apis.io/schemas/aserto/aserto-authorizer-v2pathseparator/)
+- [v2QueryOptions](https://apis.io/schemas/aserto/aserto-authorizer-v2queryoptions/)
+- [v2QueryRequest](https://apis.io/schemas/aserto/aserto-authorizer-v2queryrequest/)
+- [v2QueryResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2queryresponse/)
+- [- TRACE_LEVEL_UNKNOWN: Value not set.\n - TRACE_LEVEL_OFF: ExplainOffV1   ExplainModeV1 = \"off\"\n - TRACE_LEVEL_FULL: ExplainFullV1  ExplainModeV1 = \"full\"\n - TRACE_LEVEL_NOTES: ExplainNotesV1 ExplainModeV1 = \"notes\"\n - TRACE_LEVEL_FAILS: ExplainFailsV1 ExplainModeV1 = \"fails\](https://apis.io/schemas/aserto/aserto-authorizer-v2tracelevel/)
+- [protobufAny](https://apis.io/schemas/aserto/aserto-decision-logs-protobufany/)
+- …and 82 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aserto Context](https://apis.io/jsonld/aserto/aserto-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Aserto API Vocabulary](https://apis.io/vocabularies/aserto/aserto-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Aserto Authorizer Examples](https://apis.io/examples/aserto/aserto-authorizer-examples/)
+- [Aserto Decision Logs Examples](https://apis.io/examples/aserto/aserto-decision-logs-examples/)
+- [Aserto Directory Examples](https://apis.io/examples/aserto/aserto-directory-examples/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [aserto//v2/.proto Authorizer API](https://apis.io/collections/aserto/open-aserto-authorizer-api/)
+- [aserto//v2/.proto Authorizer authzen API](https://apis.io/collections/aserto/open-aserto-authzen-api/)
+- [aserto//v2/.proto Authorizer decision_logs API](https://apis.io/collections/aserto/open-aserto-decision-logs-api/)
+- [aserto//v2/.proto Authorizer directory API](https://apis.io/collections/aserto/open-aserto-directory-api/)
+- [aserto//v2/.proto Authorizer Info API](https://apis.io/collections/aserto/open-aserto-info-api/)
+- [aserto//v2/.proto Authorizer Policy API](https://apis.io/collections/aserto/open-aserto-policy-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Aserto — jsonschema rules](https://apis.io/rules/aserto/aserto-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Aserto Authentication](https://apis.io/security/aserto/aserto-authentication/)
+- [Aserto Domain Security](https://apis.io/security/aserto/aserto-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Aserto Plans Pricing](https://apis.io/plans/aserto/aserto-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Aserto Rate Limits](https://apis.io/rate-limits/aserto/aserto-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Aserto Finops](https://apis.io/finops/aserto/aserto-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.aserto.com/)
+- [Documentation](https://docs.aserto.com/docs)
+- [Pricing](https://www.aserto.com/pricing)
+- [Blog](https://www.aserto.com/blog)
+- [Status](https://status.aserto.com)
+
+## API Evangelist rating
+
+**Not rated** — this company is recorded as no longer operating, so no score is published. If it is in fact operating, say so on this repository and it will be re-profiled.
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Aserto: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aserto/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
