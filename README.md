@@ -66,9 +66,9 @@
 
 > **No longer operating.** This company or product has shut down, been discontinued, or been deprecated. This profile is kept as a historical record and is not maintained or rated.
 
-Aserto is a cloud-native authorization platform providing fine-grained, policy-based access control for applications and APIs. Built on Open Policy Agent (OPA) and a Google Zanzibar-inspired directory, Aserto exposes REST and gRPC APIs for the Authorizer (real-time authorization decisions), Directory (managing users, groups, objects, and relations), and Decision Logs (audit trails of authorization events). The open-source Topaz engine carries the technology forward after the commercial SaaS control plane was wound down in May 2025.
+Aserto provides cloud‑native authorization as a service for developers, delivering fine‑grained, policy‑based access control across applications and APIs. Built on the Open Policy Agent (OPA) and inspired by Google Zanzibar, Aserto offers REST and gRPC endpoints for real‑time authorization decisions, directory management of users, groups, objects, and relations, as well as comprehensive decision‑logs for audit and compliance. The platform supports RBAC, ABAC, and ReBAC models, enabling developers to add robust security in under a day. After winding down its commercial SaaS control plane in May 2025, the open‑source Topaz engine continues the core functionality for self‑hosted deployments.
 
-**Areas:** Authorization · Fine-Grained Access Control · RBAC · ABAC · ReBAC · Policy · Open Policy Agent · OPA · Cloud-Native · Security · Defunct
+**Areas:** Authorization · Fine-Grained Access Control · RBAC · ABAC · ReBAC · Policy · OPA · Cloud-Native · Security · Defunct
 
 ## Aserto on APIs.io (historical record)
 
@@ -76,14 +76,14 @@ Everything profiled for Aserto is published on APIs.io rather than in this repos
 
 ### APIs (8)
 
-- [Aserto Decision Logs API](https://apis.io/apis/aserto/aserto-decision-logs-api/) — Collects and surfaces a complete audit trail of authorization decisions made by connected Authorizer instances. Supports compliance, debugging, and…
+- [Aserto Decision Logs API](https://apis.io/apis/aserto/aserto-decision-logs-api-2/) — Collects and surfaces a complete audit trail of authorization decisions made by connected Authorizer instances. Supports compliance, debugging, and…
 - [Aserto Control Plane API](https://apis.io/apis/aserto/aserto-control-plane-api/) — Management API for the Aserto SaaS control plane (wound down May 2025, succeeded by the open-source Topaz project). Provided lifecycle management of…
 - [Aserto Authorizer API](https://apis.io/apis/aserto/aserto-authorizer-api/) — The Authorizer API from Aserto — 4 operation(s) for authorizer.
 - [Aserto Decision Logs API](https://apis.io/apis/aserto/aserto-decision-logs-api/) — The decision_logs API from Aserto — 6 operation(s) for decision_logs.
 - [Aserto Directory API](https://apis.io/apis/aserto/aserto-directory-api/) — The directory API from Aserto — 14 operation(s) for directory.
 - [Aserto Info API](https://apis.io/apis/aserto/aserto-info-api/) — The Info API from Aserto — 1 operation(s) for info.
 - [Aserto Policy API](https://apis.io/apis/aserto/aserto-policy-api/) — The Policy API from Aserto — 2 operation(s) for policy.
-- [Aserto Auth ZEN API](https://apis.io/apis/aserto/aserto-auth-zen-api/) — The Auth ZEN API from Aserto — 5 operation(s) for auth zen.
+- [Aserto Auth ZEN API](https://apis.io/apis/aserto/aserto-auth-zen-api/) — The Auth ZEN API from Aserto, for auth zen.
 
 ### Published properties
 
@@ -95,7 +95,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Aserto Agentic Access](https://apis.io/agentic-access/aserto/aserto-agentic-access/)
 
-#### JSON Schema (107)
+#### JSON Schema (134)
 
 The data models the API reads and writes.
 
@@ -124,7 +124,7 @@ The data models the API reads and writes.
 - [v2QueryResponse](https://apis.io/schemas/aserto/aserto-authorizer-v2queryresponse/)
 - [- TRACE_LEVEL_UNKNOWN: Value not set.\n - TRACE_LEVEL_OFF: ExplainOffV1   ExplainModeV1 = \"off\"\n - TRACE_LEVEL_FULL: ExplainFullV1  ExplainModeV1 = \"full\"\n - TRACE_LEVEL_NOTES: ExplainNotesV1 ExplainModeV1 = \"notes\"\n - TRACE_LEVEL_FAILS: ExplainFailsV1 ExplainModeV1 = \"fails\](https://apis.io/schemas/aserto/aserto-authorizer-v2tracelevel/)
 - [protobufAny](https://apis.io/schemas/aserto/aserto-decision-logs-protobufany/)
-- …and 82 more published on APIs.io
+- …and 109 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -157,11 +157,12 @@ Postman and Open Collection request collections.
 - [aserto//v2/.proto Authorizer Info API](https://apis.io/collections/aserto/open-aserto-info-api/)
 - [aserto//v2/.proto Authorizer Policy API](https://apis.io/collections/aserto/open-aserto-policy-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Aserto — jsonschema rules](https://apis.io/rules/aserto/aserto-jsonschema-spectral-rules/)
+- [Aserto API Rules](https://apis.io/rules/aserto/aserto-rules/)
 
 #### Security (2)
 
@@ -194,6 +195,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.aserto.com/)
 - [Documentation](https://docs.aserto.com/docs)
+- [Getting started](https://docs.aserto.com/docs/getting-started/peoplefinder/peoplefinder-overview)
 - [Pricing](https://www.aserto.com/pricing)
 - [Blog](https://www.aserto.com/blog)
 - [Status](https://status.aserto.com)
