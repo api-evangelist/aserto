@@ -83,7 +83,7 @@ Everything profiled for Aserto is published on APIs.io rather than in this repos
 - [Aserto Directory API](https://apis.io/apis/aserto/aserto-directory-api/) — The directory API from Aserto — 14 operation(s) for directory.
 - [Aserto Info API](https://apis.io/apis/aserto/aserto-info-api/) — The Info API from Aserto — 1 operation(s) for info.
 - [Aserto Policy API](https://apis.io/apis/aserto/aserto-policy-api/) — The Policy API from Aserto — 2 operation(s) for policy.
-- [Aserto Auth ZEN API](https://apis.io/apis/aserto/aserto-auth-zen-api/) — The Auth ZEN API from Aserto, for auth zen.
+- [Aserto Auth ZEN API](https://apis.io/apis/aserto/aserto-auth-zen-api/) — The Auth ZEN API from Aserto — 5 operation(s) for auth zen.
 
 ### Published properties
 
@@ -197,7 +197,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.aserto.com/docs)
 - [Getting started](https://docs.aserto.com/docs/getting-started/peoplefinder/peoplefinder-overview)
 - [Pricing](https://www.aserto.com/pricing)
+- [Support](https://www.aserto.com/contact-engineer)
 - [Blog](https://www.aserto.com/blog)
+- [Terms of service](https://www.aserto.com/terms-of-service)
+- [Privacy policy](https://www.aserto.com/privacy-policy)
 - [Status](https://status.aserto.com)
 
 ## API Evangelist rating
